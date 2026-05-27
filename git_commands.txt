@@ -1,0 +1,41 @@
+git config --list  499  bash
+  500  bash
+  501  /opt/homebrew/bin/python3.13 /Users/nikhil.uday@cohesity.com/Documents/github-devops/testing.py
+  502  git init
+  503  pwd
+  504  ls -a
+  505  git status
+  506  git add testing.py 
+  507  git status
+  508  git commit -m "testing files"
+  509  git status
+  510  git config --global username
+  511  git config --global user.name
+  512  git config --list
+  513  git config --global user.name nikhiluk25
+  514  git config --global user.email "nikhilinban3@gmail.com"
+  515  git config --list
+  516  git init
+  517  git add .
+  518  git commit -m "with correct user"
+  519  history
+  502  git init
+  503  pwd
+  504  ls -a
+  505  git status
+  506  git add testing.py 
+  507  git status
+  508  git commit -m "testing files"
+  509  git status
+  510  git config --global username
+  523  git commit -m "cmds"
+  525  git branch -M main
+  526  git remote -v
+  528  git remote -v
+  529  git origin push master
+  530  git push origin master
+  531  git branch -M master
+  532  git push origin master
+  534  git push origin master
+  535  git branch
+  536  history
